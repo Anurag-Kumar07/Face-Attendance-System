@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# Generated runtime data
+dataset/*/
+models/*.pkl
+reports/*.xlsx
+logs/*.log
+
+# Keep folder placeholders
+!dataset/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
+!logs/.gitkeep
+!database/.gitkeep
+!assets/.gitkeep
