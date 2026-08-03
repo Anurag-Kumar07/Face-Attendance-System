@@ -13,3 +13,20 @@ A production-quality final-year Python project for registering students with a w
 - Monthly Excel report generation.
 - SQLite database storage.
 - Error handling for duplicate IDs, unavailable camera, invalid input, missing faces, database issues, and corrupted image files.
+
+## Tech Stack
+- Python
+- OpenCV
+- face_recognition
+- Tkinter
+- SQLite
+- Pandas
+- NumPy
+- OpenPyXL
+- Git & GitHub
+
+## Future Improvements
+- Multi-camera support
+- Cloud database
+- Email attendance reports
+- Face mask detection
